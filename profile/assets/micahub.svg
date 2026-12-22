@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">MicaHub</title>
+  <!-- Full-bleed avatar based on the folded M from MicaHub/MicaRun, app/web/mark.svg. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".74" y2="1">
+      <stop stop-color="#5cc4ff"/>
+      <stop offset=".44" stop-color="#198cf5"/>
+      <stop offset="1" stop-color="#0057c8"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".78" cy=".03" r=".88">
+      <stop stop-color="#88efff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#1794ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="back" x1=".08" y1=".08" x2=".68" y2=".78">
+      <stop stop-color="white"/>
+      <stop offset=".53" stop-color="#ebf8ff"/>
+      <stop offset=".83" stop-color="#c1e5ff"/>
+      <stop offset="1" stop-color="#88caff"/>
+    </linearGradient>
+    <linearGradient id="front" x1=".72" y1=".15" x2=".9" y2="1">
+      <stop stop-color="white"/>
+      <stop offset=".65" stop-color="#f0fcff"/>
+      <stop offset="1" stop-color="#c0e9ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H64V64H0Z"/>
+  <path fill="url(#light)" d="M0 0H64V64H0Z"/>
+  <g transform="translate(0 .25)">
+    <path fill="url(#back)" d="M11 47V20Q11 13 17 16L34 31 27 39 19 32V47Z"/>
+    <path fill="url(#front)" d="M22 42 45 17Q53 11 53 21V47H44V31L29 48Z"/>
+  </g>
+</svg>
