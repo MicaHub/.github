@@ -16,7 +16,7 @@
 
 私たちは Apple シリコン向けのオープンソース AI ランタイム [**MicaRun**](https://github.com/MicaHub/MicaRun/blob/main/README.ja.md) を開発しています。文章作成アプリと音声アシスタントは、メモリに読み込んだモデルを共有できます。下書きの途中で質問すると、MicaRun は文章の生成を一時停止し、質問に答えてから続きを書くことができます。
 
-M3 Pro での [MicaRun v0.16 の比較テスト](https://github.com/MicaHub/MicaRun/blob/main/docs/benchmarks.md#sharing-a-worker)では、2 つのクライアントで Gemma 3 270M を共有すると、推論プロセスの合計メモリ使用量が **1,295 MiB から 644.6 MiB** に減りました。
+M3 Pro での [MicaRun v0.16 の比較テスト](https://github.com/MicaHub/MicaRun/blob/main/docs/benchmarks.md#sharing-a-worker)では、2 つのクライアントで Gemma 3 270M を共有すると、推論プロセスの合計メモリ使用量が **1,295&nbsp;MiB から 644.6&nbsp;MiB** に減りました。
 
 ## はじめに
 

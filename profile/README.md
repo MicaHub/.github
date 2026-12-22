@@ -16,7 +16,7 @@
 
 We build [**MicaRun**](https://github.com/MicaHub/MicaRun), an open-source AI runtime for Apple silicon. A writing app and a voice assistant can share one copy of a model. When you ask a question, MicaRun can pause the draft, answer you and resume writing.
 
-In our [MicaRun v0.16 test with two clients](https://github.com/MicaHub/MicaRun/blob/main/docs/benchmarks.md#sharing-a-worker) on an M3 Pro, sharing Gemma 3 270M cut worker memory from **1,295 MiB to 644.6 MiB**.
+In our [MicaRun v0.16 test with two clients](https://github.com/MicaHub/MicaRun/blob/main/docs/benchmarks.md#sharing-a-worker) on an M3 Pro, sharing Gemma 3 270M cut worker memory from **1,295&nbsp;MiB to 644.6&nbsp;MiB**.
 
 ## Get started
 

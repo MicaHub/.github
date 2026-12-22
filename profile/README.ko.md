@@ -16,7 +16,7 @@
 
 우리는 Apple Silicon용 오픈 소스 AI 런타임 [**MicaRun**](https://github.com/MicaHub/MicaRun/blob/main/README.ko.md)을 개발합니다. 글쓰기 앱과 음성 비서가 메모리에 올린 모델 하나를 함께 쓸 수 있습니다. 초안을 작성하는 중에 질문하면 MicaRun은 글쓰기를 잠시 멈추고 질문에 답한 뒤 이어서 작성할 수 있습니다.
 
-M3 Pro로 진행한 [MicaRun v0.16 실험](https://github.com/MicaHub/MicaRun/blob/main/docs/benchmarks.md#sharing-a-worker)에서 두 클라이언트가 Gemma 3 270M을 공유했을 때 추론 프로세스의 전체 메모리 사용량이 **1,295 MiB에서 644.6 MiB**로 줄었습니다.
+M3 Pro로 진행한 [MicaRun v0.16 실험](https://github.com/MicaHub/MicaRun/blob/main/docs/benchmarks.md#sharing-a-worker)에서 두 클라이언트가 Gemma 3 270M을 공유했을 때 추론 프로세스의 전체 메모리 사용량이 **1,295&nbsp;MiB에서 644.6&nbsp;MiB**로 줄었습니다.
 
 ## 시작하기
 

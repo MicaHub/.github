@@ -16,7 +16,7 @@
 
 我们在做 [**MicaRun**](https://github.com/MicaHub/MicaRun/blob/main/README.zh-CN.md)，一个面向 Apple 芯片的开源本地 AI 运行时。假设写作应用正在起草文章，这时你问了语音助手一个问题。MicaRun 可以先暂停写作，让同一份模型回答你，再接着往下写。
 
-我们在 M3 Pro 上用两个客户端[测试了 MicaRun v0.16](https://github.com/MicaHub/MicaRun/blob/main/docs/benchmarks.md#sharing-a-worker)。共用 Gemma 3 270M 后，推理进程合计占用的内存从 **1,295 MiB 降到 644.6 MiB**。
+我们在 M3 Pro 上用两个客户端[测试了 MicaRun v0.16](https://github.com/MicaHub/MicaRun/blob/main/docs/benchmarks.md#sharing-a-worker)。共用 Gemma 3 270M 后，推理进程合计占用的内存从 **1,295&nbsp;MiB 降到 644.6&nbsp;MiB**。
 
 ## 从这里开始
 
