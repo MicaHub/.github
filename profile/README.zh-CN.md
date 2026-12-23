@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MicaHub/.github/main/profile/assets/cover-dark.svg">
-  <img src="https://raw.githubusercontent.com/MicaHub/.github/main/profile/assets/cover.svg" width="100%" alt="MicaHub · 在你的 Mac 上运行 AI。">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MicaHub/.github/main/profile/assets/mica-night.jpg">
+  <img src="https://raw.githubusercontent.com/MicaHub/.github/main/profile/assets/mica-day.jpg" width="100%" alt="MicaHub · 在你的 Mac 上运行 AI。">
 </picture>
 
 <p align="center">
